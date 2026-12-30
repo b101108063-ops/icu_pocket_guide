@@ -261,9 +261,9 @@ class _EndoScreenState extends State<EndoScreen> {
 
         _buildStepCard("Step 2: Potassium (鉀離子)", Colors.yellowAccent, [
           "決定能否給 Insulin 的關鍵！",
-          "K < 3.3: ⛔ 禁止給 Insulin！先補 KCL 20-40 mEq/hr。",
-          "K 3.3-5.2: 補 KCL 20-30 mEq/L + Insulin。",
-          "K > 5.2: 不補鉀，每 2hr 追蹤。",
+          "K < 3.5: ⛔ 禁止給 Insulin！先補 KCL 10-20 mEq/hr。",
+          "K 3.5-5.0: 補 KCL 20-30 mEq/L + Insulin。",
+          "K > 5.0: 不補鉀，每 2hr 追蹤。",
         ]),
         _buildStepCard("Step 3: Insulin (胰島素)", Colors.redAccent, [
           "RI Infusion: 0.1 U/kg/hr。",
