@@ -272,7 +272,7 @@ class _PulmEdemaScreenState extends State<PulmEdemaScreen> {
         _buildExpTile(
           "A. 血管擴張劑 (Vasodilators)",
           [
-            "NTG (首選): 5-10 mcg/min 開始滴定。\n   注意: 禁用于 RV Infarct, 威而鋼使用者。",
+            "NTG (首選): 5-10 mcg/min 開始滴定。\n   注意: 禁用於 RV Infarct, 威而鋼使用者。",
             "Nipride: 高血壓危象用 (0.2-0.5 mcg/kg/min)。",
             "角色: 降 Afterload 效果優於利尿劑。",
           ],

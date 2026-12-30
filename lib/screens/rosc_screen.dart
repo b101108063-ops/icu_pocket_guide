@@ -63,7 +63,7 @@ class _RoscScreenState extends State<RoscScreen> {
           const SizedBox(height: 16),
 
           // 2. 低溫療法 (TTM)
-          _buildSectionHeader("2. TTM 低溫療法 (32-34°C)", icon: Icons.ac_unit),
+          _buildSectionHeader("2. TTM 溫度控制 (32-37.5°C)", icon: Icons.ac_unit),
           _buildTtmIndicationCard(),
           _buildTtmProtocolCard(),
 
@@ -171,7 +171,7 @@ class _RoscScreenState extends State<RoscScreen> {
         children: [
           ListTile(
             leading: const Icon(Icons.timer, color: Colors.cyanAccent),
-            title: const Text("療程: 持續 24 小時"),
+            title: const Text("療程: 溫控持續 ≥ 36 小時 (AHA 2025)"),
             subtitle: const Text("原則: 快快降溫，慢慢回溫 (0.2-0.5°C/hr)"),
           ),
           ListTile(

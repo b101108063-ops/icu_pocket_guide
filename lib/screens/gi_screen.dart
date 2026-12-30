@@ -120,7 +120,7 @@ class GiScreen extends StatelessWidget {
 
         _buildExpTile(
           "C. 止血劑 (Antifibrinolytics)",
-          ["Transamin: 可考慮 250-500mg IV Q6-8H。"],
+          ["Transamin: 不建議常規使用 (HALT-IT 2020: 未降低死亡，靜脈血栓與 Seizure 增加)。"],
           Icons.medication_liquid,
           Colors.grey,
         ),

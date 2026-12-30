@@ -206,7 +206,7 @@ class _TtmTab extends StatelessWidget {
                   style: TextStyle(color: Colors.cyanAccent),
                 ),
                 subtitle: const Text(
-                  "32-34°C 維持 24hr (或 36°C)",
+                  "32-37.5°C 擇一恆定，維持 ≥ 36hr (AHA 2025)",
                   style: TextStyle(color: Colors.white70),
                 ),
               ),
@@ -299,8 +299,8 @@ class _TtmTab extends StatelessWidget {
             padding: const EdgeInsets.all(12),
             child: Column(
               children: [
-                _buildRow("SpO2", "94-98% (避免 Hyperoxia)", Colors.white),
-                _buildRow("MAP", "65-75 mmHg (確保腦灌流)", Colors.white),
+                _buildRow("SpO2", "90-98% (AHA 2025；ERC 94-98%，避免 Hyperoxia)", Colors.white),
+                _buildRow("MAP", "≥ 65 mmHg (確保腦灌流)", Colors.white),
                 _buildRow("PCI", "若 STEMI 應儘早會診", Colors.white),
               ],
             ),
