@@ -180,8 +180,8 @@ class AdrenalScreen extends StatelessWidget {
     return Column(
       children: [
         _buildDrugCard("Hydrocortisone (Solu-Cortef)", "首選藥物 (糖+礦物皮質素)", [
-          "Septic Shock: 200 mg/day (50mg Q6H 或 100mg Q8H)。",
-          "Adrenal Crisis: 100 mg IV Q8H。",
+          "Septic Shock: 200 mg/day (50mg Q6H 或 continuous infusion)。",
+          "Adrenal Crisis: 100 mg IV bolus -> 200 mg/24hr (continuous 或 50mg Q6H)。",
           "Thyroid Storm: 300 mg Load -> 100 mg Q8H。",
           "停藥: 休克改善後需 Taper (幾天內)，防反彈。",
         ], Colors.blueAccent),

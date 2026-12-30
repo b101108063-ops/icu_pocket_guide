@@ -97,14 +97,14 @@ class _SeizureScreenState extends State<SeizureScreen> {
                   20,
                   30,
                   "Rate: 100 mg/min",
-                  note: "手冊建議: 1200-1600mg (3-4 vials)",
+                  note: "Status: 40mg/kg (Max 3000mg)；手冊 1200-1600mg",
                 ),
                 _buildAedCard(
                   "Keppra (Levetiracetam)",
                   20,
                   60,
                   "Rate: > 15 min",
-                  note: "手冊建議: 1000mg (2 vials)",
+                  note: "Status: 60mg/kg (Max 4500mg)；手冊 1000mg 劑量偏低",
                 ),
                 _buildDilantinCard(), // Dilantin 有特殊警示，獨立寫
 
